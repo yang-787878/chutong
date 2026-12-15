@@ -3,6 +3,8 @@
 面向工商业分布式光伏配储项目的“风险体检 + 合同要点 + 收益测算”演示原型。  
 **零构建、零依赖**：HTML + CSS + 原生 JavaScript（ES Modules），不需要 npm install。
 
+**在线演示**：https://yang-787878.github.io/chutong/
+
 ---
 
 ## 一、怎么运行
